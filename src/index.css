@@ -1,0 +1,81 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    background-color: #0b0c0e;
+    color: #f4f3ee;
+    scroll-behavior: smooth;
+    overflow-x: clip;
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  body {
+    min-height: 100dvh;
+    overflow-x: clip;
+    background-color: #0b0c0e;
+    background-image:
+      radial-gradient(64rem 34rem at 15% -10%, rgba(245, 158, 11, 0.10), transparent 60%),
+      radial-gradient(50rem 28rem at 92% 0%, rgba(244, 243, 238, 0.045), transparent 58%),
+      radial-gradient(rgba(255, 255, 255, 0.055) 1px, transparent 1px);
+    background-size: 100% 100%, 100% 100%, 26px 26px;
+    background-attachment: fixed;
+    font-family: 'Inter', system-ui, sans-serif;
+  }
+
+  button,
+  a,
+  select {
+    -webkit-tap-highlight-color: transparent;
+  }
+}
+
+.tabular {
+  font-variant-numeric: tabular-nums;
+}
+
+.surface-card {
+  background: linear-gradient(180deg, rgba(22, 25, 31, 0.92), rgba(15, 17, 21, 0.96));
+  border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.surface-card-hover {
+  transition: transform 180ms cubic-bezier(0.16, 1, 0.3, 1),
+    border-color 180ms cubic-bezier(0.16, 1, 0.3, 1),
+    background-color 180ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.surface-card-hover:hover {
+  border-color: rgba(245, 158, 11, 0.38);
+  transform: translateY(-2px);
+}
+
+.btn-touch {
+  touch-action: manipulation;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .surface-card-hover {
+    transition: none;
+  }
+  .surface-card-hover:hover {
+    transform: none;
+  }
+}
+
+/* Custom subtle scrollbars */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #0b0c0e;
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, 0.14);
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(245, 158, 11, 0.45);
+}

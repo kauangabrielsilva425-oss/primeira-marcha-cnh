@@ -1,0 +1,696 @@
+{
+  "pegadinhas": [
+    {
+      "id": 1,
+      "category": "Sinalização",
+      "title": "Agente x semáforo",
+      "trap": "O sinal está verde, então posso seguir mesmo com o agente mandando parar.",
+      "rule": "A ordem do agente prevalece sobre os demais sinais e as normas de circulação.",
+      "ref": "S1 • art. 89"
+    },
+    {
+      "id": 2,
+      "category": "Sinalização",
+      "title": "Semáforo x placa",
+      "trap": "Uma placa sempre prevalece sobre o semáforo.",
+      "rule": "Na hierarquia da sinalização, o semáforo prevalece sobre os demais sinais.",
+      "ref": "S1 • art. 89"
+    },
+    {
+      "id": 3,
+      "category": "Sinalização",
+      "title": "Formato das placas",
+      "trap": "Toda placa de regulamentação é circular.",
+      "rule": "PARE, octogonal, e Dê a Preferência, triangular, são exceções de formato.",
+      "ref": "S2"
+    },
+    {
+      "id": 4,
+      "category": "Sinalização",
+      "title": "PARE x Dê a Preferência",
+      "trap": "As duas placas exigem exatamente a mesma conduta.",
+      "rule": "PARE exige imobilização. Dê a Preferência exige ceder passagem, parando quando necessário.",
+      "ref": "S2"
+    },
+    {
+      "id": 5,
+      "category": "Sinalização",
+      "title": "Parar x estacionar",
+      "trap": "Proibido estacionar é igual a proibido parar e estacionar.",
+      "rule": "R-6a proíbe estacionar; R-6c proíbe as duas condutas. Outras restrições continuam aplicáveis.",
+      "ref": "S2"
+    },
+    {
+      "id": 6,
+      "category": "Sinalização",
+      "title": "Velocidade máxima",
+      "trap": "Uma placa de 60 km/h manda manter exatamente 60.",
+      "rule": "R-19 indica a velocidade máxima permitida. As condições podem exigir velocidade menor.",
+      "ref": "S2"
+    },
+    {
+      "id": 7,
+      "category": "Sinalização",
+      "title": "Amarelo x branco",
+      "trap": "As linhas amarelas e brancas têm o mesmo significado.",
+      "rule": "Nas linhas divisórias de fluxos, amarelo separa sentidos opostos; branco separa faixas do mesmo sentido. As cores têm outras aplicações.",
+      "ref": "S3"
+    },
+    {
+      "id": 8,
+      "category": "Sinalização",
+      "title": "Contínua simples x dupla",
+      "trap": "Só a amarela dupla contínua proíbe ultrapassar.",
+      "rule": "A linha amarela simples contínua também proíbe a ultrapassagem que a atravesse.",
+      "ref": "S3"
+    },
+    {
+      "id": 9,
+      "category": "Sinalização",
+      "title": "Linha amarela mista",
+      "trap": "Os dois lados da linha mista permitem ultrapassar.",
+      "rule": "Observe a linha do seu lado: contínua restringe; seccionada pode permitir, respeitadas as demais condições.",
+      "ref": "S3"
+    },
+    {
+      "id": 10,
+      "category": "Sinalização",
+      "title": "Advertência",
+      "trap": "Uma placa de advertência pode ser ignorada porque é apenas um aviso.",
+      "rule": "Ela antecipa um perigo ou condição da via. Adeque a condução ao risco indicado.",
+      "ref": "S4"
+    },
+    {
+      "id": 11,
+      "category": "Preferência e circulação",
+      "title": "Regra da direita",
+      "trap": "Em qualquer cruzamento sem sinalização, quem vem da direita tem preferência.",
+      "rule": "Primeiro verifique rodovia e rotatória. Nos demais casos de fluxos que se cruzam em local não sinalizado, aplica-se a preferência de quem vem pela direita.",
+      "ref": "S1 • art. 29; S5"
+    },
+    {
+      "id": 12,
+      "category": "Preferência e circulação",
+      "title": "Rotatória",
+      "trap": "Quem está entrando na rotatória tem preferência.",
+      "rule": "Na situação não sinalizada, a preferência é de quem já circula por ela.",
+      "ref": "S1 • art. 29; S5"
+    },
+    {
+      "id": 13,
+      "category": "Preferência e circulação",
+      "title": "Avenida mais larga",
+      "trap": "A via mais larga ou movimentada é automaticamente preferencial.",
+      "rule": "Largura e movimento, isoladamente, não definem preferência. Observe a sinalização e as regras aplicáveis.",
+      "ref": "S1 • art. 29"
+    },
+    {
+      "id": 14,
+      "category": "Preferência e circulação",
+      "title": "Cruzamento bloqueado",
+      "trap": "Com sinal verde, posso entrar mesmo sem espaço depois do cruzamento.",
+      "rule": "Não entre se houver possibilidade de ficar imobilizado e bloquear o trânsito transversal.",
+      "ref": "S1 • art. 45"
+    },
+    {
+      "id": 15,
+      "category": "Preferência e circulação",
+      "title": "Direita no vermelho",
+      "trap": "É permitido virar à direita em qualquer semáforo vermelho.",
+      "rule": "A conversão depende de sinalização que a autorize e do respeito às demais regras, inclusive aos pedestres.",
+      "ref": "S6"
+    },
+    {
+      "id": 16,
+      "category": "Preferência e circulação",
+      "title": "Veículo de emergência",
+      "trap": "Qualquer ambulância tem prioridade em qualquer situação.",
+      "rule": "Verifique o serviço realizado e a identificação pelos dispositivos regulamentares. O tipo de veículo, sozinho, não encerra a análise.",
+      "ref": "S1 • art. 29; S7"
+    },
+    {
+      "id": 17,
+      "category": "Preferência e circulação",
+      "title": "Seguir a ambulância",
+      "trap": "Posso aproveitar o caminho aberto atrás de uma ambulância.",
+      "rule": "É proibido seguir veículo em serviço de urgência para aproveitar sua prioridade.",
+      "ref": "S1 • art. 190"
+    },
+    {
+      "id": 18,
+      "category": "Preferência e circulação",
+      "title": "Saída de imóvel",
+      "trap": "Quem sai da garagem pode obrigar os outros a parar.",
+      "rule": "Ao ingressar na via saindo de um imóvel, dê preferência aos veículos e pedestres que nela transitam.",
+      "ref": "S1 • art. 36; S7"
+    },
+    {
+      "id": 19,
+      "category": "Preferência e circulação",
+      "title": "Fim da travessia",
+      "trap": "O sinal abriu, então posso avançar sobre quem ainda termina a travessia.",
+      "rule": "Deve ser respeitada a prioridade do pedestre que ainda não concluiu a travessia.",
+      "ref": "S1 • art. 70; S7"
+    },
+    {
+      "id": 20,
+      "category": "Preferência e circulação",
+      "title": "Intenção x autorização",
+      "trap": "Dar seta garante que os outros precisam permitir minha manobra.",
+      "rule": "A seta comunica intenção. Ainda é necessário verificar se a manobra pode ser executada com segurança.",
+      "ref": "S1 • arts. 34 e 35; S7"
+    },
+    {
+      "id": 21,
+      "category": "Velocidade e ultrapassagem",
+      "title": "Limites urbanos",
+      "trap": "Toda via urbana sem placa tem limite de 60 km/h.",
+      "rule": "Sem regulamentação específica: trânsito rápido 80, arterial 60, coletora 40 e local 30 km/h.",
+      "ref": "S1 • art. 61"
+    },
+    {
+      "id": 22,
+      "category": "Velocidade e ultrapassagem",
+      "title": "Rodovia de pista dupla",
+      "trap": "O limite sem placa é o mesmo para todos os veículos.",
+      "rule": "110 km/h para automóveis, camionetas, caminhonetes e motocicletas; 90 km/h para os demais veículos.",
+      "ref": "S8; S1 • art. 61"
+    },
+    {
+      "id": 23,
+      "category": "Velocidade e ultrapassagem",
+      "title": "Rodovia de pista simples",
+      "trap": "Rodovia de pista simples também permite 110 km/h sem placa.",
+      "rule": "100 km/h para automóveis, camionetas, caminhonetes e motocicletas; 90 km/h para os demais veículos.",
+      "ref": "S8; S1 • art. 61"
+    },
+    {
+      "id": 24,
+      "category": "Velocidade e ultrapassagem",
+      "title": "Estrada x rodovia",
+      "trap": "Estrada e rodovia são sinônimos na classificação do CTB.",
+      "rule": "Rodovia é via rural pavimentada; estrada, não pavimentada. Sem placa, a máxima na estrada é 60 km/h.",
+      "ref": "S1 • art. 61 e Anexo I"
+    },
+    {
+      "id": 25,
+      "category": "Velocidade e ultrapassagem",
+      "title": "Velocidade mínima",
+      "trap": "A mínima é metade da máxima em qualquer circunstância.",
+      "rule": "A regra considera as condições operacionais do trânsito e da via. Um congestionamento não obriga manter essa mínima.",
+      "ref": "S1 • art. 62"
+    },
+    {
+      "id": 26,
+      "category": "Velocidade e ultrapassagem",
+      "title": "Excesso de até 20%",
+      "trap": "Posso superar o limite em até 20%.",
+      "rule": "Percentuais classificam a infração; não autorizam excesso. Desconto técnico de medição também não é permissão para correr.",
+      "ref": "S1 • art. 218; S9"
+    },
+    {
+      "id": 27,
+      "category": "Velocidade e ultrapassagem",
+      "title": "Ultrapassagem pela direita",
+      "trap": "É proibida sem qualquer exceção.",
+      "rule": "Há exceção quando o veículo à frente indica que vai entrar à esquerda, respeitada a segurança da manobra.",
+      "ref": "S1 • art. 29; S7"
+    },
+    {
+      "id": 28,
+      "category": "Velocidade e ultrapassagem",
+      "title": "Ultrapassar bicicleta",
+      "trap": "Para ultrapassar bicicleta, basta não encostar.",
+      "rule": "Preserve pelo menos 1,5 metro de distância lateral e reduza a velocidade de forma compatível com a segurança.",
+      "ref": "S1 • arts. 201 e 220; S4"
+    },
+    {
+      "id": 29,
+      "category": "Velocidade e ultrapassagem",
+      "title": "Boa visibilidade",
+      "trap": "Boa visibilidade permite ultrapassar em qualquer lugar.",
+      "rule": "Existem proibições específicas. Nas interseções e suas proximidades, por exemplo, a ultrapassagem é proibida.",
+      "ref": "S1 • art. 33; S7"
+    },
+    {
+      "id": 30,
+      "category": "Velocidade e ultrapassagem",
+      "title": "Acostamento",
+      "trap": "Com trânsito parado, o acostamento vira uma faixa extra.",
+      "rule": "Congestionamento não autoriza circular pelo acostamento. Não confunda circulação com acesso permitido a imóveis ou áreas específicas.",
+      "ref": "S1 • arts. 29 e 193; S7"
+    },
+    {
+      "id": 31,
+      "category": "Luzes, ocupantes e infrações",
+      "title": "Luz baixa durante o dia",
+      "trap": "Durante o dia nunca preciso de luz baixa.",
+      "rule": "Ela é exigida também em túneis e sob chuva, neblina ou cerração, conforme a regra aplicável.",
+      "ref": "S10"
+    },
+    {
+      "id": 32,
+      "category": "Luzes, ocupantes e infrações",
+      "title": "Farol na rodovia",
+      "trap": "A exigência diurna em rodovia é igual em todas as situações.",
+      "rule": "Para veículos sem DRL, observe a exigência nas rodovias de pista simples fora do perímetro urbano, mesmo de dia.",
+      "ref": "S10"
+    },
+    {
+      "id": 33,
+      "category": "Luzes, ocupantes e infrações",
+      "title": "Farol da motocicleta",
+      "trap": "Moto só precisa de farol à noite.",
+      "rule": "Motocicletas, motonetas e ciclomotores devem utilizar luz baixa durante o dia e à noite.",
+      "ref": "S10"
+    },
+    {
+      "id": 34,
+      "category": "Luzes, ocupantes e infrações",
+      "title": "Pisca-alerta",
+      "trap": "Ligar o pisca-alerta permite parar em local proibido.",
+      "rule": "O dispositivo sinaliza uma situação. Ele não cria autorização para desrespeitar a proibição.",
+      "ref": "S1 • art. 40"
+    },
+    {
+      "id": 35,
+      "category": "Luzes, ocupantes e infrações",
+      "title": "Cinto no banco traseiro",
+      "trap": "No banco traseiro ou em percurso curto, o cinto é opcional.",
+      "rule": "A obrigação alcança os passageiros traseiros. Distância curta não é dispensa da regra.",
+      "ref": "S1 • art. 65"
+    },
+    {
+      "id": 36,
+      "category": "Luzes, ocupantes e infrações",
+      "title": "Transporte de criança",
+      "trap": "Para escolher o dispositivo, basta olhar a idade.",
+      "rule": "Considere também altura, peso e exceções regulamentadas. A regra geral envolve menores de 10 anos que não atingiram 1,45 m.",
+      "ref": "S11; S1 • art. 64"
+    },
+    {
+      "id": 37,
+      "category": "Luzes, ocupantes e infrações",
+      "title": "Criança na motocicleta",
+      "trap": "Criança de 7 anos já pode ser passageira de moto.",
+      "rule": "É proibido transportar menor de 10 anos ou pessoa que, nas circunstâncias, não possa cuidar da própria segurança.",
+      "ref": "S11; S1 • art. 244"
+    },
+    {
+      "id": 38,
+      "category": "Luzes, ocupantes e infrações",
+      "title": "Celular na mão",
+      "trap": "Segurar o celular enquanto dirijo é apenas infração média.",
+      "rule": "Dirigir segurando ou manuseando o celular caracteriza infração gravíssima.",
+      "ref": "S12"
+    },
+    {
+      "id": 39,
+      "category": "Luzes, ocupantes e infrações",
+      "title": "Permissão para Dirigir",
+      "trap": "Na PPD, basta ficar abaixo do limite de pontos da CNH definitiva.",
+      "rule": "A regra é própria: infração grave, gravíssima ou reincidência em média pode impedir a definitiva.",
+      "ref": "S13"
+    },
+    {
+      "id": 40,
+      "category": "Luzes, ocupantes e infrações",
+      "title": "Grave x gravíssima",
+      "trap": "As duas classificações têm a mesma pontuação e valor.",
+      "rule": "Pontuação básica: leve 3, média 4, grave 5, gravíssima 7. Valores-base: R$88,38; R$130,16; R$195,23; R$293,47. Há multiplicadores e exceções de pontuação.",
+      "ref": "S14"
+    },
+    {
+      "id": 41,
+      "category": "Consequências e direção defensiva",
+      "title": "Limite de pontos",
+      "trap": "A suspensão por pontos acontece sempre aos 20.",
+      "rule": "Para quem não exerce atividade remunerada: 40 sem gravíssima, 30 com uma e 20 com duas ou mais, em 12 meses.",
+      "ref": "S14; S15"
+    },
+    {
+      "id": 42,
+      "category": "Consequências e direção defensiva",
+      "title": "Suspensão específica",
+      "trap": "Quem tem poucos pontos nunca pode ser suspenso.",
+      "rule": "Algumas infrações preveem suspensão específica, independentemente do limite por pontuação. Existe processo administrativo.",
+      "ref": "S14; S15"
+    },
+    {
+      "id": 43,
+      "category": "Consequências e direção defensiva",
+      "title": "Penalidade x medida",
+      "trap": "Retenção e remoção são penalidades iguais à multa.",
+      "rule": "Retenção e remoção são medidas administrativas. Multa e suspensão são exemplos de penalidades.",
+      "ref": "S1 • arts. 256 e 269"
+    },
+    {
+      "id": 44,
+      "category": "Consequências e direção defensiva",
+      "title": "Advertência por escrito",
+      "trap": "Basta não repetir a mesma infração nos últimos 12 meses.",
+      "rule": "A regra exige infração leve ou média, passível de multa, e nenhuma outra infração nos últimos 12 meses.",
+      "ref": "S1 • art. 267"
+    },
+    {
+      "id": 45,
+      "category": "Consequências e direção defensiva",
+      "title": "Álcool: infração x crime",
+      "trap": "A infração administrativa por álcool é automaticamente o mesmo que o crime.",
+      "rule": "Existem consequências administrativas e critérios próprios de caracterização criminal. Analise os elementos descritos na questão.",
+      "ref": "S16; S1 • arts. 165 e 306"
+    },
+    {
+      "id": 46,
+      "category": "Consequências e direção defensiva",
+      "title": "Aquaplanagem",
+      "trap": "A melhor resposta à aquaplanagem é frear bruscamente.",
+      "rule": "Evite frenagem e movimentos bruscos. Previna com velocidade compatível, pneus adequados e atenção à água acumulada.",
+      "ref": "S17; S18"
+    },
+    {
+      "id": 47,
+      "category": "Consequências e direção defensiva",
+      "title": "Neblina",
+      "trap": "Farol alto melhora a visão na neblina.",
+      "rule": "A reflexão da luz pode aumentar o ofuscamento. Utilize iluminação adequada e reduza a velocidade.",
+      "ref": "S17; S18"
+    },
+    {
+      "id": 48,
+      "category": "Consequências e direção defensiva",
+      "title": "Curva",
+      "trap": "Posso entrar rápido e corrigir com uma freada forte dentro da curva.",
+      "rule": "Ajuste a velocidade antes da curva e evite manobras bruscas.",
+      "ref": "S17; S18"
+    },
+    {
+      "id": 49,
+      "category": "Consequências e direção defensiva",
+      "title": "Distâncias",
+      "trap": "Reação, frenagem e parada são a mesma distância.",
+      "rule": "Reação: antes de começar a frear. Frenagem: do acionamento do freio à imobilização. Parada: soma dessas parcelas.",
+      "ref": "S19"
+    },
+    {
+      "id": 50,
+      "category": "Consequências e direção defensiva",
+      "title": "Sonolência",
+      "trap": "Café, música alta e vidro aberto resolvem o sono.",
+      "rule": "Esses recursos não substituem descanso. Reconheça a sonolência e interrompa a condução em local seguro.",
+      "ref": "S17; S18"
+    },
+    {
+      "id": 51,
+      "category": "Socorro, veículo e meio ambiente",
+      "title": "Segurança da cena",
+      "trap": "A primeira atitude é correr até a vítima.",
+      "rule": "Primeiro avalie a segurança, proteja-se, sinalize sem se expor e acione o socorro.",
+      "ref": "S20; S21"
+    },
+    {
+      "id": 52,
+      "category": "Socorro, veículo e meio ambiente",
+      "title": "Movimentação da vítima",
+      "trap": "Toda vítima deve ser retirada imediatamente do veículo.",
+      "rule": "Não movimente sem necessidade. Diante de risco iminente, siga orientação do serviço de emergência e conduta apropriada.",
+      "ref": "S20; S21"
+    },
+    {
+      "id": 53,
+      "category": "Socorro, veículo e meio ambiente",
+      "title": "Capacete do acidentado",
+      "trap": "Retirar o capacete ajuda qualquer motociclista acidentado.",
+      "rule": "Para o leigo, a orientação geral é não retirar: a movimentação pode agravar lesões. Siga o serviço de emergência.",
+      "ref": "S21"
+    },
+    {
+      "id": 54,
+      "category": "Socorro, veículo e meio ambiente",
+      "title": "Água e medicamentos",
+      "trap": "Dar água ou remédio sempre ajuda a vítima.",
+      "rule": "Não ofereça por iniciativa própria líquidos, alimentos ou medicamentos à vítima de sinistro.",
+      "ref": "S20; S21"
+    },
+    {
+      "id": 55,
+      "category": "Socorro, veículo e meio ambiente",
+      "title": "Telefones de emergência",
+      "trap": "SAMU, Bombeiros e PRF têm o mesmo telefone.",
+      "rule": "192: SAMU. 193: Bombeiros. 191: Polícia Rodoviária Federal.",
+      "ref": "S22"
+    },
+    {
+      "id": 56,
+      "category": "Socorro, veículo e meio ambiente",
+      "title": "Sulcos do pneu",
+      "trap": "Os sulcos servem principalmente para enfeitar ou diminuir ruído.",
+      "rule": "Eles ajudam a escoar água e manter aderência. A profundidade mínima regulamentar é 1,6 mm.",
+      "ref": "S19; S23"
+    },
+    {
+      "id": 57,
+      "category": "Socorro, veículo e meio ambiente",
+      "title": "Óleo do motor",
+      "trap": "Óleo e líquido de arrefecimento cumprem a mesma função.",
+      "rule": "O óleo lubrifica e reduz atrito. Não confunda os sistemas e seus fluidos.",
+      "ref": "S19"
+    },
+    {
+      "id": 58,
+      "category": "Socorro, veículo e meio ambiente",
+      "title": "Arrefecimento",
+      "trap": "O sistema de arrefecimento serve para aumentar a potência.",
+      "rule": "Ele controla a temperatura de funcionamento e ajuda a evitar superaquecimento.",
+      "ref": "S19"
+    },
+    {
+      "id": 59,
+      "category": "Socorro, veículo e meio ambiente",
+      "title": "Catalisador",
+      "trap": "Retirar o catalisador é uma boa forma de melhorar o veículo.",
+      "rule": "Ele participa do controle de emissões. Sua retirada compromete essa função ambiental.",
+      "ref": "S19"
+    },
+    {
+      "id": 60,
+      "category": "Socorro, veículo e meio ambiente",
+      "title": "Banguela",
+      "trap": "Descer em ponto morto é uma técnica segura de economia.",
+      "rule": "A banguela reduz recursos de controle, como o freio-motor. A descida exige marcha e velocidade adequadas.",
+      "ref": "S17; S18"
+    }
+  ],
+  "macetes": [
+    {
+      "id": 1,
+      "group": "Leia o que a questão pede",
+      "title": "Procure o comando",
+      "tip": "Antes das alternativas, identifique: correta, incorreta, exceção ou primeira providência?",
+      "ref": ""
+    },
+    {
+      "id": 2,
+      "group": "Leia o que a questão pede",
+      "title": "Destaque NÃO e EXCETO",
+      "tip": "Essas palavras mudam o objetivo da resposta. Releia o comando antes de marcar.",
+      "ref": ""
+    },
+    {
+      "id": 3,
+      "group": "Leia o que a questão pede",
+      "title": "Descubra quem é o sujeito",
+      "tip": "Condutor, proprietário, passageiro e pedestre podem ter obrigações diferentes.",
+      "ref": ""
+    },
+    {
+      "id": 4,
+      "group": "Leia o que a questão pede",
+      "title": "Localize o cenário",
+      "tip": "Urbano ou rural? Dia ou noite? Pista simples ou dupla? Com ou sem sinalização?",
+      "ref": ""
+    },
+    {
+      "id": 5,
+      "group": "Leia o que a questão pede",
+      "title": "Confira os termos absolutos",
+      "tip": "Ao ler sempre, nunca ou somente, procure condições e possíveis exceções. A palavra não define o gabarito.",
+      "ref": ""
+    },
+    {
+      "id": 6,
+      "group": "Leia o que a questão pede",
+      "title": "Não descarte pela palavra",
+      "tip": "Uma alternativa com nenhuma pode estar correta. Confira a regra completa, não apenas um termo.",
+      "ref": ""
+    },
+    {
+      "id": 7,
+      "group": "Leia a alternativa inteira",
+      "title": "Separe duas afirmações",
+      "tip": "Uma primeira parte correta não salva uma segunda parte errada. Avalie a alternativa inteira.",
+      "ref": ""
+    },
+    {
+      "id": 8,
+      "group": "Leia a alternativa inteira",
+      "title": "Não invente uma permissão",
+      "tip": "Pressa, pouca distância e ausência de fiscalização não criam exceções à lei.",
+      "ref": ""
+    },
+    {
+      "id": 9,
+      "group": "Leia a alternativa inteira",
+      "title": "Procure a condição esquecida",
+      "tip": "Entre duas respostas parecidas, confira sinalização, segurança, urgência e prioridade do pedestre.",
+      "ref": ""
+    },
+    {
+      "id": 10,
+      "group": "Leia a alternativa inteira",
+      "title": "Memorize o motivo",
+      "tip": "Explique por que a resposta está certa. Não dependa da letra ou da posição no simulado.",
+      "ref": ""
+    },
+    {
+      "id": 11,
+      "group": "Leia a alternativa inteira",
+      "title": "80, 60, 40, 30",
+      "tip": "Associe a trânsito rápido, arterial, coletora e local, nessa ordem, sem regulamentação específica.",
+      "ref": "S1"
+    },
+    {
+      "id": 12,
+      "group": "Leia a alternativa inteira",
+      "title": "Dupla 110, simples 100",
+      "tip": "Para automóveis, camionetas, caminhonetes e motocicletas, nas rodovias sem placa específica.",
+      "ref": "S8"
+    },
+    {
+      "id": 13,
+      "group": "Memorize com as condições",
+      "title": "Demais veículos: 90",
+      "tip": "Nas rodovias de pista simples ou dupla sem regulamentação específica, o limite dos demais veículos é 90 km/h.",
+      "ref": "S8"
+    },
+    {
+      "id": 14,
+      "group": "Memorize com as condições",
+      "title": "Estrada: 60",
+      "tip": "Na classificação do CTB, estrada é via rural não pavimentada. Sem placa específica, máxima de 60 km/h.",
+      "ref": "S1"
+    },
+    {
+      "id": 15,
+      "group": "Memorize com as condições",
+      "title": "Metade, com contexto",
+      "tip": "Ao calcular a mínima, considere também as condições operacionais do trânsito e da via.",
+      "ref": "S1"
+    },
+    {
+      "id": 16,
+      "group": "Memorize com as condições",
+      "title": "3, 4, 5, 7",
+      "tip": "Leve, média, grave e gravíssima. O último salto é para sete, não para seis. Observe exceções legais de pontuação.",
+      "ref": "S14"
+    },
+    {
+      "id": 17,
+      "group": "Memorize com as condições",
+      "title": "Sem, uma, duas: 40, 30, 20",
+      "tip": "Para quem não exerce atividade remunerada, conte as gravíssimas em 12 meses ao analisar suspensão por pontos.",
+      "ref": "S15"
+    },
+    {
+      "id": 18,
+      "group": "Memorize com as condições",
+      "title": "Amarelo: sentidos opostos",
+      "tip": "Use a associação para linhas divisórias de fluxos, sem generalizar para toda marca amarela.",
+      "ref": "S3"
+    },
+    {
+      "id": 19,
+      "group": "Associe o sinal à regra",
+      "title": "Na mista, olhe o seu lado",
+      "tip": "A linha adjacente ao veículo é decisiva para interpretar a restrição. A permissão ainda depende de segurança.",
+      "ref": "S3"
+    },
+    {
+      "id": 20,
+      "group": "Associe o sinal à regra",
+      "title": "PARE tem oito lados",
+      "tip": "Associe o octógono à parada obrigatória e o triângulo invertido a Dê a Preferência.",
+      "ref": "S2"
+    },
+    {
+      "id": 21,
+      "group": "Associe o sinal à regra",
+      "title": "Preferência: cenário primeiro",
+      "tip": "Antes de responder direita, confira rodovia, rotatória e sinalização.",
+      "ref": "S1; S5"
+    },
+    {
+      "id": 22,
+      "group": "Associe o sinal à regra",
+      "title": "Seta informa a intenção",
+      "tip": "Sinalizar não elimina a necessidade de verificar se a manobra é segura.",
+      "ref": "S7"
+    },
+    {
+      "id": 23,
+      "group": "Associe o sinal à regra",
+      "title": "Máxima é teto",
+      "tip": "A placa não obriga manter aquela velocidade quando as condições exigem redução.",
+      "ref": "S2"
+    },
+    {
+      "id": 24,
+      "group": "Associe o sinal à regra",
+      "title": "Chuva pede mais espaço",
+      "tip": "Nas questões defensivas, procure velocidade compatível e maior margem de segurança.",
+      "ref": "S18"
+    },
+    {
+      "id": 25,
+      "group": "Resolva e revise situações",
+      "title": "Curva: ajuste antes",
+      "tip": "Antecipe a redução. Evite depender de frenagem brusca dentro da curva.",
+      "ref": "S18"
+    },
+    {
+      "id": 26,
+      "group": "Resolva e revise situações",
+      "title": "Parada = reação + frenagem",
+      "tip": "Não troque a distância total pela parcela percorrida depois de acionar o freio.",
+      "ref": "S19"
+    },
+    {
+      "id": 27,
+      "group": "Resolva e revise situações",
+      "title": "Não vire outra vítima",
+      "tip": "Avalie a segurança da cena antes de se aproximar para prestar auxílio.",
+      "ref": "S20"
+    },
+    {
+      "id": 28,
+      "group": "Resolva e revise situações",
+      "title": "Preserve e peça orientação",
+      "tip": "Evite movimentação e intervenções improvisadas. Siga o socorro profissional.",
+      "ref": "S21"
+    },
+    {
+      "id": 29,
+      "group": "Resolva e revise situações",
+      "title": "Separe três perguntas",
+      "tip": "Qual a natureza da infração? Qual a penalidade? Qual a medida administrativa? São análises diferentes.",
+      "ref": "S1"
+    },
+    {
+      "id": 30,
+      "group": "Resolva e revise situações",
+      "title": "Explique todo erro",
+      "tip": "Registre: o que interpretei, qual é a regra e qual detalhe mudaria minha resposta.",
+      "ref": ""
+    }
+  ]
+}

@@ -1,0 +1,878 @@
+[
+  {
+    "code": "A-10a",
+    "name": "Entroncamento oblíquo à esquerda",
+    "category": "Advertência",
+    "image": "/placas/A-10a.png"
+  },
+  {
+    "code": "A-10b",
+    "name": "Entroncamento oblíquo à direita",
+    "category": "Advertência",
+    "image": "/placas/A-10b.png"
+  },
+  {
+    "code": "A-11a",
+    "name": "Junções sucessivas contrárias primeira à esquerda",
+    "category": "Advertência",
+    "image": "/placas/A-11a.png"
+  },
+  {
+    "code": "A-11b",
+    "name": "Junções sucessivas contrárias primeira à direita",
+    "category": "Advertência",
+    "image": "/placas/A-11b.png"
+  },
+  {
+    "code": "A-12",
+    "name": "Interseção em círculo",
+    "category": "Advertência",
+    "image": "/placas/A-12.png"
+  },
+  {
+    "code": "A-13a",
+    "name": "Confluência à esquerda",
+    "category": "Advertência",
+    "image": "/placas/A-13a.png"
+  },
+  {
+    "code": "A-13b",
+    "name": "Confluência à direita",
+    "category": "Advertência",
+    "image": "/placas/A-13b.png"
+  },
+  {
+    "code": "A-14",
+    "name": "Semáforo à frente",
+    "category": "Advertência",
+    "image": "/placas/A-14.png"
+  },
+  {
+    "code": "A-15",
+    "name": "Parada obrigatória à frente",
+    "category": "Advertência",
+    "image": "/placas/A-15.png"
+  },
+  {
+    "code": "A-16",
+    "name": "Bonde / VLT",
+    "category": "Advertência",
+    "image": "/placas/A-16.png"
+  },
+  {
+    "code": "A-17",
+    "name": "Pista irregular",
+    "category": "Advertência",
+    "image": "/placas/A-17.png"
+  },
+  {
+    "code": "A-18",
+    "name": "Saliência ou lombada",
+    "category": "Advertência",
+    "image": "/placas/A-18.png"
+  },
+  {
+    "code": "A-19",
+    "name": "Depressão",
+    "category": "Advertência",
+    "image": "/placas/A-19.png"
+  },
+  {
+    "code": "A-1a",
+    "name": "Curva acentuada à esquerda",
+    "category": "Advertência",
+    "image": "/placas/A-1a.png"
+  },
+  {
+    "code": "A-1b",
+    "name": "Curva acentuada à direita",
+    "category": "Advertência",
+    "image": "/placas/A-1b.png"
+  },
+  {
+    "code": "A-20a",
+    "name": "Declive acentuado",
+    "category": "Advertência",
+    "image": "/placas/A-20a.png"
+  },
+  {
+    "code": "A-20b",
+    "name": "Aclive acentuado",
+    "category": "Advertência",
+    "image": "/placas/A-20b.png"
+  },
+  {
+    "code": "A-21a",
+    "name": "Estreitamento de pista ao centro",
+    "category": "Advertência",
+    "image": "/placas/A-21a.png"
+  },
+  {
+    "code": "A-21b",
+    "name": "Estreitamento de pista à esquerda",
+    "category": "Advertência",
+    "image": "/placas/A-21b.png"
+  },
+  {
+    "code": "A-21c",
+    "name": "Estreitamento de pista à direita",
+    "category": "Advertência",
+    "image": "/placas/A-21c.png"
+  },
+  {
+    "code": "A-21d",
+    "name": "Alargamento de pista à esquerda",
+    "category": "Advertência",
+    "image": "/placas/A-21d.png"
+  },
+  {
+    "code": "A-21e",
+    "name": "Alargamento de pista à direita",
+    "category": "Advertência",
+    "image": "/placas/A-21e.png"
+  },
+  {
+    "code": "A-22",
+    "name": "Ponte estreita",
+    "category": "Advertência",
+    "image": "/placas/A-22.png"
+  },
+  {
+    "code": "A-23",
+    "name": "Ponte móvel",
+    "category": "Advertência",
+    "image": "/placas/A-23.png"
+  },
+  {
+    "code": "A-24",
+    "name": "Obras",
+    "category": "Advertência",
+    "image": "/placas/A-24.png"
+  },
+  {
+    "code": "A-25",
+    "name": "Mão dupla adiante",
+    "category": "Advertência",
+    "image": "/placas/A-25.png"
+  },
+  {
+    "code": "A-26a",
+    "name": "Sentido único",
+    "category": "Advertência",
+    "image": "/placas/A-26a.png"
+  },
+  {
+    "code": "A-26b",
+    "name": "Sentido duplo",
+    "category": "Advertência",
+    "image": "/placas/A-26b.png"
+  },
+  {
+    "code": "A-27",
+    "name": "Área com desmoronamento",
+    "category": "Advertência",
+    "image": "/placas/A-27.png"
+  },
+  {
+    "code": "A-28",
+    "name": "Pista escorregadia",
+    "category": "Advertência",
+    "image": "/placas/A-28.png"
+  },
+  {
+    "code": "A-29",
+    "name": "Projeção de cascalho",
+    "category": "Advertência",
+    "image": "/placas/A-29.png"
+  },
+  {
+    "code": "A-2a",
+    "name": "Curva à esquerda",
+    "category": "Advertência",
+    "image": "/placas/A-2a.png"
+  },
+  {
+    "code": "A-2b",
+    "name": "Curva à direita",
+    "category": "Advertência",
+    "image": "/placas/A-2b.png"
+  },
+  {
+    "code": "A-30a",
+    "name": "Trânsito de ciclistas",
+    "category": "Advertência",
+    "image": "/placas/A-30a.png"
+  },
+  {
+    "code": "A-30b",
+    "name": "Passagem sinalizada de ciclistas",
+    "category": "Advertência",
+    "image": "/placas/A-30b.png"
+  },
+  {
+    "code": "A-30c",
+    "name": "Trânsito compartilhado por ciclistas e pedestres",
+    "category": "Advertência",
+    "image": "/placas/A-30c.png"
+  },
+  {
+    "code": "A-31",
+    "name": "Trânsito de tratores ou maquinaria agrícola",
+    "category": "Advertência",
+    "image": "/placas/A-31.png"
+  },
+  {
+    "code": "A-32a",
+    "name": "Trânsito de pedestres",
+    "category": "Advertência",
+    "image": "/placas/A-32a.png"
+  },
+  {
+    "code": "A-32b",
+    "name": "Passagem sinalizada de pedestres",
+    "category": "Advertência",
+    "image": "/placas/A-32b.png"
+  },
+  {
+    "code": "A-33a",
+    "name": "Área escolar",
+    "category": "Advertência",
+    "image": "/placas/A-33a.png"
+  },
+  {
+    "code": "A-33b",
+    "name": "Passagem sinalizada de escolares",
+    "category": "Advertência",
+    "image": "/placas/A-33b.png"
+  },
+  {
+    "code": "A-34",
+    "name": "Crianças",
+    "category": "Advertência",
+    "image": "/placas/A-34.png"
+  },
+  {
+    "code": "A-35",
+    "name": "Animais",
+    "category": "Advertência",
+    "image": "/placas/A-35.png"
+  },
+  {
+    "code": "A-36",
+    "name": "Animais selvagens",
+    "category": "Advertência",
+    "image": "/placas/A-36.png"
+  },
+  {
+    "code": "A-37",
+    "name": "Altura limitada",
+    "category": "Advertência",
+    "image": "/placas/A-37.png"
+  },
+  {
+    "code": "A-38",
+    "name": "Largura limitada",
+    "category": "Advertência",
+    "image": "/placas/A-38.png"
+  },
+  {
+    "code": "A-39",
+    "name": "Passagem de nível sem barreira",
+    "category": "Advertência",
+    "image": "/placas/A-39.png"
+  },
+  {
+    "code": "A-3a",
+    "name": "Pista sinuosa à esquerda",
+    "category": "Advertência",
+    "image": "/placas/A-3a.png"
+  },
+  {
+    "code": "A-3b",
+    "name": "Pista sinuosa à direita",
+    "category": "Advertência",
+    "image": "/placas/A-3b.png"
+  },
+  {
+    "code": "A-40",
+    "name": "Passagem de nível com barreira",
+    "category": "Advertência",
+    "image": "/placas/A-40.png"
+  },
+  {
+    "code": "A-41",
+    "name": "Cruz de Santo André",
+    "category": "Advertência",
+    "image": "/placas/A-41.png"
+  },
+  {
+    "code": "A-42a",
+    "name": "Início de pista dupla",
+    "category": "Advertência",
+    "image": "/placas/A-42a.png"
+  },
+  {
+    "code": "A-42b",
+    "name": "Fim de pista dupla",
+    "category": "Advertência",
+    "image": "/placas/A-42b.png"
+  },
+  {
+    "code": "A-42c",
+    "name": "Pista dividida",
+    "category": "Advertência",
+    "image": "/placas/A-42c.png"
+  },
+  {
+    "code": "A-43",
+    "name": "Aeroporto",
+    "category": "Advertência",
+    "image": "/placas/A-43.png"
+  },
+  {
+    "code": "A-44",
+    "name": "Vento lateral",
+    "category": "Advertência",
+    "image": "/placas/A-44.png"
+  },
+  {
+    "code": "A-45",
+    "name": "Rua sem saída",
+    "category": "Advertência",
+    "image": "/placas/A-45.png"
+  },
+  {
+    "code": "A-46",
+    "name": "Peso bruto total limitado",
+    "category": "Advertência",
+    "image": "/placas/A-46.png"
+  },
+  {
+    "code": "A-47",
+    "name": "Peso limitado por eixo",
+    "category": "Advertência",
+    "image": "/placas/A-47.png"
+  },
+  {
+    "code": "A-48",
+    "name": "Comprimento limitado",
+    "category": "Advertência",
+    "image": "/placas/A-48.png"
+  },
+  {
+    "code": "A-49a",
+    "name": "Pedestres à esquerda, VLT à direita",
+    "category": "Advertência",
+    "image": "/placas/A-49a.png"
+  },
+  {
+    "code": "A-49b",
+    "name": "Pedestres à direita, VLT à esquerda",
+    "category": "Advertência",
+    "image": "/placas/A-49b.png"
+  },
+  {
+    "code": "A-4a",
+    "name": "Curva acentuada em \"S\" à esquerda",
+    "category": "Advertência",
+    "image": "/placas/A-4a.png"
+  },
+  {
+    "code": "A-4b",
+    "name": "Curva acentuada em \"S\" à direita",
+    "category": "Advertência",
+    "image": "/placas/A-4b.png"
+  },
+  {
+    "code": "A-50a",
+    "name": "Veículos à esquerda, VLT à direita",
+    "category": "Advertência",
+    "image": "/placas/A-50a.png"
+  },
+  {
+    "code": "A-50b",
+    "name": "Veículos à direita, VLT à esquerda",
+    "category": "Advertência",
+    "image": "/placas/A-50b.png"
+  },
+  {
+    "code": "A-5a",
+    "name": "Curva em \"S\" à esquerda",
+    "category": "Advertência",
+    "image": "/placas/A-5a.png"
+  },
+  {
+    "code": "A-5b",
+    "name": "Curva em \"S\" à direita",
+    "category": "Advertência",
+    "image": "/placas/A-5b.png"
+  },
+  {
+    "code": "A-6",
+    "name": "Cruzamento de vias",
+    "category": "Advertência",
+    "image": "/placas/A-6.png"
+  },
+  {
+    "code": "A-7a",
+    "name": "Via lateral à esquerda",
+    "category": "Advertência",
+    "image": "/placas/A-7a.png"
+  },
+  {
+    "code": "A-7b",
+    "name": "Via lateral à direita",
+    "category": "Advertência",
+    "image": "/placas/A-7b.png"
+  },
+  {
+    "code": "A-8",
+    "name": "Interseção em \"T\"",
+    "category": "Advertência",
+    "image": "/placas/A-8.png"
+  },
+  {
+    "code": "A-9",
+    "name": "Bifurcação em \"Y\"",
+    "category": "Advertência",
+    "image": "/placas/A-9.png"
+  },
+  {
+    "code": "DEF-01",
+    "name": "Símbolo Internacional de Acesso Indicação de rota, mobiliário, espaço ou equipamento urbano que atende às exigências de normas de acessibilidade",
+    "category": "Indicação",
+    "image": "/placas/DEF-01.png"
+  },
+  {
+    "code": "R-1",
+    "name": "Parada obrigatória",
+    "category": "Regulamentação",
+    "image": "/placas/R-1.png"
+  },
+  {
+    "code": "R-10",
+    "name": "Proibido trânsito de veículos automotores",
+    "category": "Regulamentação",
+    "image": "/placas/R-10.png"
+  },
+  {
+    "code": "R-11",
+    "name": "Proibido trânsito de veículos de tração animal",
+    "category": "Regulamentação",
+    "image": "/placas/R-11.png"
+  },
+  {
+    "code": "R-12",
+    "name": "Proibido trânsito de bicicletas",
+    "category": "Regulamentação",
+    "image": "/placas/R-12.png"
+  },
+  {
+    "code": "R-13",
+    "name": "Proibido trânsito de tratores e máquinas de obras",
+    "category": "Regulamentação",
+    "image": "/placas/R-13.png"
+  },
+  {
+    "code": "R-14",
+    "name": "Peso bruto total máximo permitido",
+    "category": "Regulamentação",
+    "image": "/placas/R-14.png"
+  },
+  {
+    "code": "R-15",
+    "name": "Altura máxima permitida",
+    "category": "Regulamentação",
+    "image": "/placas/R-15.png"
+  },
+  {
+    "code": "R-16",
+    "name": "R-16",
+    "category": "Regulamentação",
+    "image": "/placas/R-16.png"
+  },
+  {
+    "code": "R-17",
+    "name": "Largura máxima permitida Peso máximo permitido por eixo",
+    "category": "Regulamentação",
+    "image": "/placas/R-17.png"
+  },
+  {
+    "code": "R-18",
+    "name": "Comprimento máximo permitido",
+    "category": "Regulamentação",
+    "image": "/placas/R-18.png"
+  },
+  {
+    "code": "R-19",
+    "name": "Velocidade máxima permitida",
+    "category": "Regulamentação",
+    "image": "/placas/R-19.png"
+  },
+  {
+    "code": "R-2",
+    "name": "Dê a preferência",
+    "category": "Regulamentação",
+    "image": "/placas/R-2.png"
+  },
+  {
+    "code": "R-20",
+    "name": "Proibido acionar buzina ou sinal sonoro",
+    "category": "Regulamentação",
+    "image": "/placas/R-20.png"
+  },
+  {
+    "code": "R-21",
+    "name": "Alfândega",
+    "category": "Regulamentação",
+    "image": "/placas/R-21.png"
+  },
+  {
+    "code": "R-22",
+    "name": "Uso obrigatório de corrente",
+    "category": "Regulamentação",
+    "image": "/placas/R-22.png"
+  },
+  {
+    "code": "R-23",
+    "name": "Conserve-se à direita",
+    "category": "Regulamentação",
+    "image": "/placas/R-23.png"
+  },
+  {
+    "code": "R-24a",
+    "name": "Sentido de circulação da via/pista",
+    "category": "Regulamentação",
+    "image": "/placas/R-24a.png"
+  },
+  {
+    "code": "R-24b",
+    "name": "Passagem obrigatória",
+    "category": "Regulamentação",
+    "image": "/placas/R-24b.png"
+  },
+  {
+    "code": "R-25a",
+    "name": "Vire à esquerda",
+    "category": "Regulamentação",
+    "image": "/placas/R-25a.png"
+  },
+  {
+    "code": "R-25b",
+    "name": "Vire à direita",
+    "category": "Regulamentação",
+    "image": "/placas/R-25b.png"
+  },
+  {
+    "code": "R-25c",
+    "name": "Siga em frente ou à esquerda",
+    "category": "Regulamentação",
+    "image": "/placas/R-25c.png"
+  },
+  {
+    "code": "R-25d",
+    "name": "Siga em frente ou à direita",
+    "category": "Regulamentação",
+    "image": "/placas/R-25d.png"
+  },
+  {
+    "code": "R-26",
+    "name": "Siga em frente",
+    "category": "Regulamentação",
+    "image": "/placas/R-26.png"
+  },
+  {
+    "code": "R-27",
+    "name": "Ônibus, caminhões e veículos de grande porte mantenham-se à direita",
+    "category": "Regulamentação",
+    "image": "/placas/R-27.png"
+  },
+  {
+    "code": "R-28",
+    "name": "Duplo sentido de circulação",
+    "category": "Regulamentação",
+    "image": "/placas/R-28.png"
+  },
+  {
+    "code": "R-29",
+    "name": "Proibido trânsito de pedestres",
+    "category": "Regulamentação",
+    "image": "/placas/R-29.png"
+  },
+  {
+    "code": "R-3",
+    "name": "Sentido proibido",
+    "category": "Regulamentação",
+    "image": "/placas/R-3.png"
+  },
+  {
+    "code": "R-30",
+    "name": "Pedestre, ande pela esquerda",
+    "category": "Regulamentação",
+    "image": "/placas/R-30.png"
+  },
+  {
+    "code": "R-31",
+    "name": "Pedestre, ande pela direita",
+    "category": "Regulamentação",
+    "image": "/placas/R-31.png"
+  },
+  {
+    "code": "R-32",
+    "name": "Circulação exclusiva de ônibus",
+    "category": "Regulamentação",
+    "image": "/placas/R-32.png"
+  },
+  {
+    "code": "R-33",
+    "name": "Sentido de circulação na rotatória",
+    "category": "Regulamentação",
+    "image": "/placas/R-33.png"
+  },
+  {
+    "code": "R-34",
+    "name": "Circulação exclusiva de bicicletas",
+    "category": "Regulamentação",
+    "image": "/placas/R-34.png"
+  },
+  {
+    "code": "R-35a",
+    "name": "Ciclista, transite à esquerda",
+    "category": "Regulamentação",
+    "image": "/placas/R-35a.png"
+  },
+  {
+    "code": "R-35b",
+    "name": "Ciclista, transite à direita",
+    "category": "Regulamentação",
+    "image": "/placas/R-35b.png"
+  },
+  {
+    "code": "R-36a",
+    "name": "Ciclistas à esquerda, pedestres à direita",
+    "category": "Regulamentação",
+    "image": "/placas/R-36a.png"
+  },
+  {
+    "code": "R-36b",
+    "name": "Pedestres à esquerda, ciclistas à direita",
+    "category": "Regulamentação",
+    "image": "/placas/R-36b.png"
+  },
+  {
+    "code": "R-37",
+    "name": "Proibido trânsito de motocicletas, motonetas e ciclomotores",
+    "category": "Regulamentação",
+    "image": "/placas/R-37.png"
+  },
+  {
+    "code": "R-38",
+    "name": "Proibido trânsito de ônibus",
+    "category": "Regulamentação",
+    "image": "/placas/R-38.png"
+  },
+  {
+    "code": "R-39",
+    "name": "Circulação exclusiva de caminhão",
+    "category": "Regulamentação",
+    "image": "/placas/R-39.png"
+  },
+  {
+    "code": "R-40",
+    "name": "Trânsito proibido a carros de mão",
+    "category": "Regulamentação",
+    "image": "/placas/R-40.png"
+  },
+  {
+    "code": "R-41",
+    "name": "Circulação exclusiva de VLT / bonde",
+    "category": "Regulamentação",
+    "image": "/placas/R-41.png"
+  },
+  {
+    "code": "R-42a",
+    "name": "Ciclistas à esquerda, VLT à direita",
+    "category": "Regulamentação",
+    "image": "/placas/R-42a.png"
+  },
+  {
+    "code": "R-42b",
+    "name": "Ciclistas à direita, VLT à esquerda",
+    "category": "Regulamentação",
+    "image": "/placas/R-42b.png"
+  },
+  {
+    "code": "R-43a",
+    "name": "Veículos à esquerda, VLT à direita",
+    "category": "Regulamentação",
+    "image": "/placas/R-43a.png"
+  },
+  {
+    "code": "R-43b",
+    "name": "Veículos à direita, VLT à esquerda",
+    "category": "Regulamentação",
+    "image": "/placas/R-43b.png"
+  },
+  {
+    "code": "R-44",
+    "name": "Circulação compartilhada de ciclistas e pedestres",
+    "category": "Regulamentação",
+    "image": "/placas/R-44.png"
+  },
+  {
+    "code": "R-4a",
+    "name": "Proibido virar à esquerda",
+    "category": "Regulamentação",
+    "image": "/placas/R-4a.png"
+  },
+  {
+    "code": "R-4b",
+    "name": "Proibido virar à direita",
+    "category": "Regulamentação",
+    "image": "/placas/R-4b.png"
+  },
+  {
+    "code": "R-5a",
+    "name": "Proibido retornar à esquerda",
+    "category": "Regulamentação",
+    "image": "/placas/R-5a.png"
+  },
+  {
+    "code": "R-5b",
+    "name": "Proibido retornar à direita",
+    "category": "Regulamentação",
+    "image": "/placas/R-5b.png"
+  },
+  {
+    "code": "R-6a",
+    "name": "Proibido estacionar",
+    "category": "Regulamentação",
+    "image": "/placas/R-6a.png"
+  },
+  {
+    "code": "R-6b",
+    "name": "Estacionamento regulamentado",
+    "category": "Regulamentação",
+    "image": "/placas/R-6b.png"
+  },
+  {
+    "code": "R-6c",
+    "name": "Proibido parar e estacionar",
+    "category": "Regulamentação",
+    "image": "/placas/R-6c.png"
+  },
+  {
+    "code": "R-7",
+    "name": "Proibido ultrapassar",
+    "category": "Regulamentação",
+    "image": "/placas/R-7.png"
+  },
+  {
+    "code": "R-8a",
+    "name": "Proibido mudar de faixa ou pista de trânsito da esquerda para direita",
+    "category": "Regulamentação",
+    "image": "/placas/R-8a.png"
+  },
+  {
+    "code": "R-8b",
+    "name": "Proibido mudar de faixa ou pista de trânsito da direita para a esquerda",
+    "category": "Regulamentação",
+    "image": "/placas/R-8b.png"
+  },
+  {
+    "code": "R-9",
+    "name": "Proibido trânsito de caminhões",
+    "category": "Regulamentação",
+    "image": "/placas/R-9.png"
+  },
+  {
+    "code": "SAU-06",
+    "name": "Serviço Telefônico Locais com telefone para uso público",
+    "category": "Indicação",
+    "image": "/placas/SAU-06.png"
+  },
+  {
+    "code": "SAU-08",
+    "name": "Borracharia Locais que apresentam serviço de borracheiro",
+    "category": "Indicação",
+    "image": "/placas/SAU-08.png"
+  },
+  {
+    "code": "SAU-09",
+    "name": "Abastecimento Existência de posto de abastecimento",
+    "category": "Indicação",
+    "image": "/placas/SAU-09.png"
+  },
+  {
+    "code": "SAU-10",
+    "name": "Pronto Socorro Existência de pronto-socorro, hospital, ou casa de saúde",
+    "category": "Indicação",
+    "image": "/placas/SAU-10.png"
+  },
+  {
+    "code": "SAU-12",
+    "name": "Restaurante Existência de restaurante ou lanchonete",
+    "category": "Indicação",
+    "image": "/placas/SAU-12.png"
+  },
+  {
+    "code": "SAU-13",
+    "name": "Hotel Locais com serviços hoteleiros",
+    "category": "Indicação",
+    "image": "/placas/SAU-13.png"
+  },
+  {
+    "code": "SAU-18",
+    "name": "Pedágio Existência de praça de pedágio",
+    "category": "Indicação",
+    "image": "/placas/SAU-18.png"
+  },
+  {
+    "code": "SAU-19",
+    "name": "Terminal Rodoviário Terminais de passageiros de ônibus urbano, interurbano ou rodoviário",
+    "category": "Indicação",
+    "image": "/placas/SAU-19.png"
+  },
+  {
+    "code": "SAU-21",
+    "name": "Aeroporto Aeroportos domésticos e internacionais",
+    "category": "Indicação",
+    "image": "/placas/SAU-21.png"
+  },
+  {
+    "code": "SAU-26",
+    "name": "Ponto de Parada Ponto de parada de ônibus",
+    "category": "Indicação",
+    "image": "/placas/SAU-26.png"
+  },
+  {
+    "code": "TAR-03",
+    "name": "Parque Urbano Parque urbanos com predominância de áreas verdes",
+    "category": "Indicação",
+    "image": "/placas/TAR-03.png"
+  },
+  {
+    "code": "THC-05",
+    "name": "Museu Locais que abrigam e conservam acervos históricos ou artísticos, abertos à visitação pública, voltados à pesquisa com o objetivo de promover estudos, educação e lazer",
+    "category": "Indicação",
+    "image": "/placas/THC-05.png"
+  },
+  {
+    "code": "THC-11",
+    "name": "Biblioteca Bibliotecas abertas ao público",
+    "category": "Indicação",
+    "image": "/placas/THC-11.png"
+  },
+  {
+    "code": "TNA-05",
+    "name": "Cachoeira Cachoeiras e quedas d'água",
+    "category": "Indicação",
+    "image": "/placas/TNA-05.png"
+  },
+  {
+    "code": "TNA-06",
+    "name": "Patrimônio Natural Áreas naturais conservadas, públicas ou privadas, com visitação permitida e reconhecidas como de interesse de preservação",
+    "category": "Indicação",
+    "image": "/placas/TNA-06.png"
+  }
+]

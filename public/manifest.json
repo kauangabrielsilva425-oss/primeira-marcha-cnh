@@ -1,0 +1,16 @@
+{
+  "name": "Primeira Marcha — CNH",
+  "short_name": "CNH 2026",
+  "description": "50 simulados comentados, 146 placas oficiais do CONTRAN, 60 pegadinhas e 30 macetes.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0B0C0E",
+  "theme_color": "#0B0C0E",
+  "icons": [
+    {
+      "src": "/placas/R-1.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    }
+  ]
+}
