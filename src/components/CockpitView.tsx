@@ -41,28 +41,22 @@ export function CockpitView({
 
   return (
     <div className="mx-auto max-w-6xl space-y-10 px-4 py-8 sm:px-6 sm:py-12">
-      {/* Hero Editorial Cockpit */}
+      {/* Hero */}
       <section className="grid gap-8 lg:grid-cols-12 lg:items-end">
-        <div className="space-y-5 lg:col-span-8">
-          <div className="inline-flex items-center gap-2 rounded-full border border-amberSignal/30 bg-amberSignal/10 px-3 py-1 font-mono text-[11px] font-medium text-amberSignal">
-            <span className="h-1.5 w-1.5 rounded-full bg-amberSignal" aria-hidden="true" />
-            Modo Intensivo · {progress.daysUntilExam}{' '}
-            {progress.daysUntilExam === 1 ? 'dia até a prova' : 'dias até a prova'}
-          </div>
+        <div className="space-y-4 lg:col-span-8">
+          <p className="text-sm font-medium text-amberSignal">
+            Faltam {progress.daysUntilExam}{' '}
+            {progress.daysUntilExam === 1 ? 'dia' : 'dias'} para a prova
+          </p>
 
-          <h1
-            className="font-display text-4xl font-bold leading-[1.03] tracking-tight text-ivory sm:text-5xl lg:text-6xl"
-            style={{ textWrap: 'balance' }}
-          >
-            Aprovação não é sorte.
-            <br />
-            <span className="text-amberSignal">É leitura de pista.</span>
+          <h1 className="font-display text-3xl font-bold tracking-tight text-ivory sm:text-4xl lg:text-5xl">
+            Simulados da prova teórica da CNH
           </h1>
 
-          <p className="max-w-2xl text-base leading-relaxed text-ivory/65">
-            {totalSimulados} simulados completos ({totalQuestions.toLocaleString('pt-BR')} questões
-            com comentário oficial do CTB), 60 pegadinhas explicadas e 30 macetes prontos para o seu
-            sprint desta semana.
+          <p className="max-w-2xl text-[15px] leading-relaxed text-ivory/65">
+            {totalSimulados} simulados ({totalQuestions.toLocaleString('pt-BR')} questões comentadas
+            com base no CTB), 146 placas oficiais do CONTRAN, 60 pegadinhas e 30 macetes para revisar
+            antes da prova.
           </p>
 
           <div className="flex flex-wrap gap-3 pt-1">
@@ -114,13 +108,13 @@ export function CockpitView({
           </div>
         </div>
 
-        {/* Status Gauge Panel */}
-        <aside className="surface-card rounded-2xl p-5 lg:col-span-4">
+        {/* Status Panel */}
+        <aside className="surface-card rounded-xl p-5 lg:col-span-4">
           <div className="mb-4 flex items-center justify-between">
-            <span className="font-mono text-[11px] uppercase tracking-wider text-ivory/50">
-              Painel de Prontidão
+            <span className="text-xs font-medium text-ivory/60">
+              Seu progresso
             </span>
-            <span className="font-mono text-xs text-amberSignal">Meta: ≥ 21/30</span>
+            <span className="text-xs text-ivory/50 tabular">Mínimo: 21/30</span>
           </div>
 
           <div className="grid grid-cols-2 gap-3">
@@ -151,17 +145,14 @@ export function CockpitView({
         <button
           type="button"
           onClick={() => onNavigate('simulados')}
-          className="surface-card surface-card-hover btn-touch flex flex-col justify-between rounded-2xl p-5 text-left focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-amberSignal"
+          className="surface-card surface-card-hover btn-touch flex flex-col justify-between rounded-xl p-5 text-left focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-amberSignal"
         >
-          <div className="space-y-2">
-            <span className="font-mono text-[11px] uppercase tracking-wider text-amberSignal">
-              Banco Oficial
-            </span>
-            <h2 className="font-display text-lg font-semibold text-ivory">
-              Escolher entre 50 simulados
+          <div className="space-y-1.5">
+            <h2 className="font-display text-base font-semibold text-ivory">
+              50 simulados
             </h2>
             <p className="text-sm text-ivory/60">
-              Alternância entre Modo Prova (40 min, nota no fim) e Modo Treino (gabarito na hora).
+              Escolha Modo Prova (40 min, resultado no final) ou Modo Treino (gabarito na hora).
             </p>
           </div>
         </button>
@@ -169,20 +160,14 @@ export function CockpitView({
         <button
           type="button"
           onClick={() => onNavigate('pegadinhas')}
-          className="surface-card surface-card-hover btn-touch flex flex-col justify-between rounded-2xl p-5 text-left focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-amberSignal"
+          className="surface-card surface-card-hover btn-touch flex flex-col justify-between rounded-xl p-5 text-left focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-amberSignal"
         >
-          <div className="space-y-2">
-            <div className="flex items-center justify-between">
-              <span className="font-mono text-[11px] uppercase tracking-wider text-amberSignal">
-                Revisão Rápida
-              </span>
-              <ShieldAlert className="h-4 w-4 text-amberSignal/70" aria-hidden="true" />
-            </div>
-            <h2 className="font-display text-lg font-semibold text-ivory">
-              60 Pegadinhas + 30 Macetes
+          <div className="space-y-1.5">
+            <h2 className="font-display text-base font-semibold text-ivory">
+              60 pegadinhas e 30 macetes
             </h2>
             <p className="text-sm text-ivory/60">
-              Compare a armadilha com a regra do CTB e elimine os erros bobos de interpretação.
+              Compare o erro mais comum com a regra do CTB e marque os que você já domina.
             </p>
           </div>
         </button>
@@ -190,17 +175,14 @@ export function CockpitView({
         <button
           type="button"
           onClick={() => onNavigate('sprint')}
-          className="surface-card surface-card-hover btn-touch flex flex-col justify-between rounded-2xl p-5 text-left focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-amberSignal"
+          className="surface-card surface-card-hover btn-touch flex flex-col justify-between rounded-xl p-5 text-left focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-amberSignal"
         >
-          <div className="space-y-2">
-            <span className="font-mono text-[11px] uppercase tracking-wider text-amberSignal">
-              Plano Enxuto
-            </span>
-            <h2 className="font-display text-lg font-semibold text-ivory">
-              Roteiro Sprint de 4 Dias
+          <div className="space-y-1.5">
+            <h2 className="font-display text-base font-semibold text-ivory">
+              Roteiro de 4 dias
             </h2>
             <p className="text-sm text-ivory/60">
-              Checklist prático de véspera com metas diárias de simulados e revisão de erros.
+              Plano diário de simulados e revisão de erros para a semana da prova.
             </p>
           </div>
         </button>
@@ -303,9 +285,9 @@ function StatTile({ label, value, sub, highlight }: StatTileProps) {
         ? 'text-stopRed'
         : 'text-ivory';
   return (
-    <div className="rounded-xl border border-white/[0.06] bg-obsidian/70 p-3">
-      <p className="font-mono text-[10px] uppercase tracking-wider text-ivory/45">{label}</p>
-      <p className={`mt-1 font-display text-2xl font-bold tabular ${valueClass}`}>{value}</p>
+    <div className="rounded-lg border border-[#252932] bg-[#101216] p-3">
+      <p className="text-xs text-ivory/50">{label}</p>
+      <p className={`mt-1 font-display text-xl font-semibold tabular ${valueClass}`}>{value}</p>
       <p className="mt-0.5 text-[11px] text-ivory/45">{sub}</p>
     </div>
   );

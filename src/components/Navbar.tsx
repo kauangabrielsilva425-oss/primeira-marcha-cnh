@@ -32,22 +32,22 @@ export function Navbar({
   return (
     <>
       {/* Top Bar (Desktop full nav, Mobile compact brand + countdown) */}
-      <header className="sticky top-0 z-40 border-b border-white/[0.08] bg-obsidian/90 backdrop-blur-xl">
+      <header className="sticky top-0 z-40 border-b border-[#252932] bg-[#0e1013]/95 backdrop-blur-md">
         <div className="mx-auto flex max-w-6xl items-center justify-between gap-3 px-4 py-2.5 sm:px-6 sm:py-3">
           <button
             type="button"
             onClick={() => onSelectTab('cockpit')}
             className="btn-touch flex items-center gap-2.5 text-left focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-amberSignal"
           >
-            <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-lg border border-amberSignal/40 bg-amberSignal/15 font-mono text-xs font-semibold text-amberSignal">
+            <span className="flex h-8 w-8 shrink-0 items-center justify-center rounded-md bg-amberSignal font-display text-xs font-bold text-obsidian">
               PM
             </span>
             <div>
-              <p className="font-display text-sm font-semibold leading-tight tracking-tight text-ivory">
+              <p className="font-display text-sm font-semibold leading-tight text-ivory">
                 Primeira Marcha
               </p>
-              <p className="font-mono text-[10px] uppercase tracking-[0.16em] text-ivory/50">
-                Exame Teórico CNH
+              <p className="text-[11px] text-ivory/50">
+                Prova teórica CNH
               </p>
             </div>
           </button>
@@ -83,8 +83,8 @@ export function Navbar({
             })}
           </nav>
 
-          <div className="flex items-center gap-1.5 rounded-lg border border-white/[0.08] bg-cockpit px-2.5 py-1.5">
-            <span className="font-mono text-[10px] uppercase tracking-wider text-ivory/50">
+          <div className="flex items-center gap-1.5 rounded-md border border-[#252932] bg-[#16191e] px-2.5 py-1.5">
+            <span className="text-xs text-ivory/55">
               Prova em
             </span>
             <select
