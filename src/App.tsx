@@ -101,18 +101,34 @@ export function App() {
     () =>
       allQuestions.filter((q) => {
         const correctLen = q.options[q.answer].length;
-        const maxWrongLen = Math.max(
-          ...(['A', 'B', 'C', 'D'] as OptionKey[])
-            .filter((k) => k !== q.answer)
-            .map((k) => q.options[k].length)
-        );
-        return correctLen <= maxWrongLen;
+        const wrongLens = (['A', 'B', 'C', 'D'] as OptionKey[])
+          .filter((k) => k !== q.answer)
+          .map((k) => q.options[k].length);
+        const avgWrongLen = wrongLens.reduce((a, b) => a + b, 0) / wrongLens.length;
+        return correctLen <= avgWrongLen;
       }),
     [allQuestions]
   );
 
+  const shuffleOptions = (q: Question): Question => {
+    const keys: OptionKey[] = ['A', 'B', 'C', 'D'];
+    const pairs = keys.map((k) => ({ text: q.options[k], isCorrect: k === q.answer }));
+    const mixed = [...pairs].sort(() => Math.random() - 0.5);
+    const nextOptions: Record<OptionKey, string> = {
+      A: mixed[0].text,
+      B: mixed[1].text,
+      C: mixed[2].text,
+      D: mixed[3].text,
+    };
+    const nextAnswer = keys[mixed.findIndex((p) => p.isCorrect)];
+    return { ...q, options: nextOptions, answer: nextAnswer };
+  };
+
   const startBalancedMode = (mode: ExamMode) => {
-    const shuffled = [...balancedQuestions].sort(() => Math.random() - 0.5).slice(0, 30);
+    const shuffled = [...balancedQuestions]
+      .sort(() => Math.random() - 0.5)
+      .slice(0, 30)
+      .map(shuffleOptions);
     setLastResult(null);
     setActiveExam({
       title: 'Modo Anti-Chute (30 questões)',
